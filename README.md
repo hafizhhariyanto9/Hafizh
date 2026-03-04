@@ -4,7 +4,7 @@
 
 📍 Bogor, Indonesia  
 📧 [hafizhhariyanto9@gmail.com](mailto:hafizhhariyanto9@gmail.com)  
-🔗 Linkedin: [Muhammad Hafizh Hariyanto](www.linkedin.com/in/muhammad-hafizh-aab9a721b)  
+🔗 Linkedin: [Muhammad Hafizh Hariyanto](https://www.linkedin.com/in/muhammad-hafizh-hariyanto-aab9a721b/?isSelfProfile=true)  
 🐱 Github: [hafizhhariyanto9](https://github.com/hafizhhariyanto9)  
 📈 Tableau: [Muhammad Hafizh Hariyanto](https://public.tableau.com/app/profile/muhammad.hafizh.hariyanto/vizzes)  
 
